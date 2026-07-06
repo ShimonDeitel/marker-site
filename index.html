@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marker - Where Did I Park</title>
+<style>
+  :root {
+    --concrete: #f1f2f3;
+    --surface: #ffffff;
+    --surface-raised: #e6e9ec;
+    --ink: #19212b;
+    --ink-faded: rgba(25,33,43,0.62);
+    --navy: #1d2e49;
+    --amber: #efa41d;
+    --amber-bright: #f9ba3e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--concrete);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  a { color: var(--navy); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 24px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; }
+  .brand svg { width: 30px; height: 30px; }
+  nav a { margin-left: 24px; text-decoration: none; color: var(--ink-faded); font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+
+  .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding: 60px 0 90px; }
+  @media (max-width: 800px) { .hero { grid-template-columns: 1fr; padding: 30px 0 50px; } }
+  h1 { font-size: 46px; line-height: 1.1; margin: 0 0 20px; font-weight: 800; }
+  h1 span { color: var(--amber); }
+  .sub { font-size: 18px; color: var(--ink-faded); max-width: 480px; margin: 0 0 32px; }
+  .cta {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--navy); color: #fff; padding: 14px 26px;
+    border-radius: 14px; text-decoration: none; font-weight: 600; font-size: 16px;
+  }
+  .cta:hover { background: #2a4266; }
+
+  .pin-scene { display: flex; justify-content: center; align-items: center; height: 260px; }
+
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 40px 0 80px; }
+  @media (max-width: 800px) { .features { grid-template-columns: 1fr; } }
+  .feature { background: var(--surface); border: 1px solid rgba(0,0,0,0.08); border-radius: 18px; padding: 28px; }
+  .feature .icon { width: 44px; height: 44px; margin-bottom: 16px; }
+  .feature h3 { margin: 0 0 8px; font-size: 18px; }
+  .feature p { margin: 0; color: var(--ink-faded); font-size: 15px; }
+
+  footer {
+    border-top: 1px solid rgba(0,0,0,0.1); padding: 30px 0; color: var(--ink-faded); font-size: 14px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 100 100" fill="none">
+        <path d="M50 10a25 25 0 0 0-25 25c0 20 25 45 25 45s25-25 25-45A25 25 0 0 0 50 10z" fill="#1D2E49"/>
+        <circle cx="50" cy="35" r="12" fill="#EFA41D"/>
+      </svg>
+      Marker
+    </div>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Never forget <span>where you parked.</span></h1>
+      <p class="sub">One tap the moment you park drops a pin at your exact spot. The pin fades out automatically after 24 hours &mdash; no clutter, no manual cleanup, just the one thing you actually need.</p>
+      <a class="cta" href="https://apps.apple.com/app/marker-where-did-i-park">Get Marker</a>
+    </div>
+    <div class="pin-scene">
+      <svg viewBox="0 0 200 220" width="180" height="198">
+        <circle cx="100" cy="100" r="82" fill="none" stroke="#dfe3e6" stroke-width="14"/>
+        <path d="M100 18 A82 82 0 0 1 168 130" fill="none" stroke="#EFA41D" stroke-width="14" stroke-linecap="round"/>
+        <path d="M65 60a35 35 0 0 1 70 0c0 26-35 62-35 62s-35-36-35-62z" fill="#1D2E49"/>
+        <circle cx="100" cy="60" r="15" fill="#EFA41D"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#EFA41D" stroke-width="1.6"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      <h3>One tap, that's it</h3>
+      <p>Tap "I Parked Here" and Marker reads your location once &mdash; no background tracking, no continuous GPS.</p>
+    </div>
+    <div class="feature">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#1D2E49" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      <h3>Auto-expires in 24 hours</h3>
+      <p>The fading ring shows exactly how much time is left. No need to remember to clear it &mdash; it clears itself.</p>
+    </div>
+    <div class="feature">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#EFA41D" stroke-width="1.6"><path d="M12 21c-5-4-9-7.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-4 8-9 12z"/></svg>
+      <h3>Private by design</h3>
+      <p>Location is only read at the moment you tap the button, never in the background, and never sent to a server.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div>&copy; 2026 Shimon Deitel. All rights reserved.</div>
+    <div><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="support.html">Support</a></div>
+  </footer>
+</div>
+</body>
+</html>
